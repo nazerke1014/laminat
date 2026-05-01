@@ -1,0 +1,204 @@
+.bebas-neue-regular {
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+.logo-box{
+    display:flex;
+    align-items:center;
+    gap: 20px;
+    position:absolute;
+    top: 20px;
+    left: 20px;
+}
+
+.logo{
+    width: 40px;
+    height: 40px;
+}
+
+.container{
+    max-width:500px;
+    background:#fff;
+    padding:20px;
+    border-radius:16px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1)"
+}
+
+body{
+    background:linear-gradient(135deg,#f7f2ea,#e7d8c9,#d6b89c);
+    color:#222;
+    min-height:100vh;
+}
+
+header{
+    background:linear-gradient(90deg,#5a3e2b,#8b5e3c);
+    color:white;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 6px 18px rgba(0,0,0,0.15);
+}
+
+header h1{
+    font-size:39px;
+    margin-bottom:8px;
+}
+
+header p{
+    font-size:16px;
+}
+
+nav{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    background:rgba(61,42,29,0.92);
+    padding:14px;
+    backdrop-filter:blur(8px);
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    padding:10px 16px;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    background:#8b5e3c;
+}
+
+.background{
+    padding:90px 20px;
+    text-align:center;
+    background:linear-gradient(rgba(0,0,0,0.35),rgba(0,0,0,0.35)),url(assets/laminate.jpg);
+    background-size:cover;
+    background-position:center;
+    color:white;
+}
+
+.hero h1{
+    font-size:40px;
+    background:rgba(0,0,0,0.5);
+    display:inline-block;
+    padding:12px, 22px;
+    border-radius:12px;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    padding:30px 20px;
+}
+
+section{
+    margin-top:40px;
+}
+
+section h2{
+    font-size:32px;
+    margin-bottom:15px;
+    color:#5a3e2b;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.card{
+    background:rgba(255,255,255,0.95);
+    border-radius:22px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,0.12);
+    transition:0.35s;
+}
+
+.card:hover{
+    transform:translateY(-8px) scale(1.02);
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:15px;
+}
+
+.card h3{
+    margin-bottom:10px;
+    font-size:18px;
+}
+
+.card p{
+    font-size:14px;
+    line-height:1.5;
+}
+
+.price{
+    color:#5a3e2b;
+    font-size:20px;
+    font-weight:bold;
+    margin:10px 0;
+}
+
+button{
+    background:linear-gradient(90deg,#5a3e2b,#8b5e3c);
+    color:white;
+    border:none;
+    padding:12px 18px;
+    border-radius:12px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+form{
+    max-width:500px;
+    background:white;
+    padding:20px;
+    border-radius:16px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.10);
+}
+
+input{
+    width:100%;
+    padding:12px;
+    margin:8px 0;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:15px;
+}
+
+#msg{
+    margin-top:10px;
+    color:green;
+    font-weight:bold;
+}
+
+footer{
+    background:linear-gradient(90deg,#222,#444);
+    color:white;
+    text-align:center;
+    padding:24px;
+    margin-top:40px;
+    border-top-left-radius:20px;
+    border-top-right-radius:20px;
+}

@@ -1,0 +1,102 @@
+body{
+    font-size:14px;
+}
+
+header{
+    padding:18px 10px;
+}
+
+header h1{
+    font-size:24px;
+}
+
+header p{
+    font-size:14px;
+}
+
+nav{
+    flex-direction:column;
+    align-items:center;
+    gap:10px;
+    padding:12px;
+}
+
+nav a{
+    width:90%;
+    text-align:center;
+    padding:10px;
+    font-size:14px;
+}
+
+.hero{
+    padding:55px 15px;
+}
+
+.hero h1{
+    font-size: 24px;
+    padding:8px 14px;
+}
+
+.container{
+    padding:18px 12px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:15px;
+}
+
+.card{
+    border-radius:18px;
+}
+
+.card img{
+    height:160px;
+}
+
+.card-content{
+    padding:12px;
+}
+
+.card h3{
+    font-size:16px;
+}
+
+.card p{
+    font-size:14px;
+}
+
+.price{
+    font-size:1rem;
+}
+
+button{
+    width:100%;
+    padding:10px;
+    font-size:14px;
+}
+
+form{
+    padding:15px;
+    border-radius:14px;
+}
+
+input{
+    padding:10px;
+    font-size:14px;
+}
+
+section h2{
+    font-size:23px;
+}
+
+section p{
+    font-size:14px;
+    line-height:1.5;
+}
+
+footer{
+    padding:18px 10px;
+    font-size:13px;
+}
